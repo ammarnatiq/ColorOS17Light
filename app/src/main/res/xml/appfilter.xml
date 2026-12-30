@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item component="ComponentInfo{com.android.chrome/com.android.chrome.MainActivity}" drawable="chrome" />
+    <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.MainActivity}" drawable="gmail" />
+    <item component="ComponentInfo{com.google.android.apps.maps/com.google.android.apps.maps.MainActivity}" drawable="googlemaps" />
+    <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.MainActivity}" drawable="gallery" />
+    <item component="ComponentInfo{com.google.android.calculator/com.google.android.calculator.MainActivity}" drawable="calculator" />
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.MainActivity}" drawable="phone" />
+    <item component="ComponentInfo{com.google.android.contacts/com.google.android.contacts.MainActivity}" drawable="contacts" />
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.MainActivity}" drawable="messages" />
+    <item component="ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.MainActivity}" drawable="playgames" />
+    <item component="ComponentInfo{com.android.camera2/com.android.camera2.MainActivity}" drawable="camera" />
+    <item component="ComponentInfo{com.android.settings/com.android.settings.MainActivity}" drawable="settings" />
+    <item component="ComponentInfo{com.google.android.youtube/com.google.android.youtube.MainActivity}" drawable="playgames" />
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.MainActivity}" drawable="filemanager" />
+    <item component="ComponentInfo{com.transsion.filemanager/com.transsion.filemanager.MainActivity}" drawable="filemanager" />
+    <item component="ComponentInfo{com.transsion.camera/com.transsion.camera.MainActivity}" drawable="camera" />
+    <item component="ComponentInfo{com.transsion.phoenix/com.transsion.phoenix.MainActivity}" drawable="browser" />
+    <item component="ComponentInfo{com.transsion.carlcare/com.transsion.carlcare.MainActivity}" drawable="carlcare" />
+    <item component="ComponentInfo{com.transsion.mobilecloner/com.transsion.mobilecloner.MainActivity}" drawable="mobilecloner" />
+    <item component="ComponentInfo{com.transsion.phonemaster/com.transsion.phonemaster.MainActivity}" drawable="phonemaster" />
+    <item component="ComponentInfo{com.transsion.theme/com.transsion.theme.MainActivity}" drawable="themes" />
+    <item component="ComponentInfo{com.transsion.calendar/com.transsion.calendar.MainActivity}" drawable="clock" />
+    <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="chrome" />
+    <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}" drawable="gmail" />
+    <item component="ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}" drawable="googlemaps" />
+    <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}" drawable="gallery" />
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}" drawable="messages" />
+    <item component="ComponentInfo{com.whatsapp.w4b/com.whatsapp.HomeActivity}" drawable="messages" />
+</resources>
